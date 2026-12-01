@@ -33,5 +33,5 @@ If you are more interested in stable releases of our apps:
 
 [maintenance-shield]: https://img.shields.io/maintenance/yes/2026.svg
 [project-stage-shield]: https://img.shields.io/badge/project%20stage-experimental-yellow.svg
-[release-shield]: https://img.shields.io/badge/version-0deff3a-blue.svg
-[release]: https://github.com/erik73/app-mailfilter/tree/0deff3a
+[release-shield]: https://img.shields.io/badge/version-355fb27-blue.svg
+[release]: https://github.com/erik73/app-mailfilter/tree/355fb27
