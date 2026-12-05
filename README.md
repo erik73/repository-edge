@@ -245,10 +245,10 @@ SOFTWARE.
 [influxdb3-explorer-armhf-shield]: https://img.shields.io/badge/armhf-no-red.svg
 [influxdb3-explorer-armv7-shield]: https://img.shields.io/badge/armv7-no-red.svg
 [influxdb3-explorer-i386-shield]: https://img.shields.io/badge/i386-no-red.svg
-[app-mailfilter]: https://github.com/erik73/app-mailfilter/tree/8d14b6f
-[app-doc-mailfilter]: https://github.com/erik73/app-mailfilter/blob/8d14b6f/README.md
+[app-mailfilter]: https://github.com/erik73/app-mailfilter/tree/4ae19a0
+[app-doc-mailfilter]: https://github.com/erik73/app-mailfilter/blob/4ae19a0/README.md
 [mailfilter-issue]: https://github.com/erik73/app-mailfilter/issues
-[mailfilter-version-shield]: https://img.shields.io/badge/version-8d14b6f-blue.svg
+[mailfilter-version-shield]: https://img.shields.io/badge/version-4ae19a0-blue.svg
 [mailfilter-aarch64-shield]: https://img.shields.io/badge/aarch64-yes-green.svg
 [mailfilter-amd64-shield]: https://img.shields.io/badge/amd64-yes-green.svg
 [mailfilter-armhf-shield]: https://img.shields.io/badge/armhf-no-red.svg
