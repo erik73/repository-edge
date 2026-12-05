@@ -1,4 +1,10 @@
 # Changelog since v6.0.5
+- Merge pull request #371 from erik73/erik73-patch-2
+
+Fix typo in README about app publication 
+- Fix typo in README about app publication
+
+Corrected typo in the README regarding app publication. 
 - Merge pull request #370 from erik73/erik73-patch-1
 
 Fix config files for Rspamd 4 
