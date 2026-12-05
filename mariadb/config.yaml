@@ -1,6 +1,6 @@
 name: MariaDB
 slug: mariadb
-version: b3a8647
+version: 6bc8264
 description: A SQL database server
 url: https://github.com/erik73/hassio-addons
 arch:
