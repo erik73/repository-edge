@@ -254,10 +254,10 @@ SOFTWARE.
 [mailfilter-armhf-shield]: https://img.shields.io/badge/armhf-no-red.svg
 [mailfilter-armv7-shield]: https://img.shields.io/badge/armv7-no-red.svg
 [mailfilter-i386-shield]: https://img.shields.io/badge/i386-no-red.svg
-[app-mailserver]: https://github.com/erik73/app-mail/tree/2641f2c
-[app-doc-mailserver]: https://github.com/erik73/app-mail/blob/2641f2c/README.md
+[app-mailserver]: https://github.com/erik73/app-mail/tree/61ac493
+[app-doc-mailserver]: https://github.com/erik73/app-mail/blob/61ac493/README.md
 [mailserver-issue]: https://github.com/erik73/app-mail/issues
-[mailserver-version-shield]: https://img.shields.io/badge/version-2641f2c-blue.svg
+[mailserver-version-shield]: https://img.shields.io/badge/version-61ac493-blue.svg
 [mailserver-aarch64-shield]: https://img.shields.io/badge/aarch64-yes-green.svg
 [mailserver-amd64-shield]: https://img.shields.io/badge/amd64-yes-green.svg
 [mailserver-armhf-shield]: https://img.shields.io/badge/armhf-no-red.svg
