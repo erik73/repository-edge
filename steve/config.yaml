@@ -1,5 +1,5 @@
 name: SteVe
-version: d266fb2
+version: 3897b71
 slug: steve
 description: OCPP server for EV charging stations
 url: https://github.com/erik73/app-steve
