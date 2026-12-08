@@ -1,5 +1,5 @@
 name: InfluxDB2
-version: 6ae9b40
+version: 103977d
 slug: influxdb2
 description: Scalable datastore for metrics, events, and real-time analytics
 url: https://github.com/erik73/hassio-addons
