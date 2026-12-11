@@ -1,4 +1,7 @@
 # Changelog since v2.0.16
+- ⬆️ Update alpine_3_25/nginx to v1.30.9-r0 (#90)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - ⬆️ Update alpine_3_25/nginx to v1.30.8-r4 (#89)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
