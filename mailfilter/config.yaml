@@ -1,5 +1,5 @@
 name: Mailfilter
-version: f969b54
+version: ddc8649
 slug: mailfilter
 description: Rspamd mailfilter for Home Assistant
 url: https://github.com/erik73/hassio-addons
