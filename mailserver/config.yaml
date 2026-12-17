@@ -1,5 +1,5 @@
 name: Mailserver
-version: b450f78
+version: 0243ebf
 slug: mailserver
 description: Postfix and Dovecot mail server for Home Assistant, with Postfix Admin
   web interface
