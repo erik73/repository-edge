@@ -1,4 +1,11 @@
 # Changelog since v5.0.4
+- ⬆️ Update alpine_3_25/nginx to v1.30.9-r0 (#391)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- Merge pull request #392 from erik73/renovate/app-base-image
+
+⬆️ Update App base image to v7.0.10 
+- ⬆️ Update App base image to v7.0.10 
 - Merge pull request #390 from erik73/renovate/alpine_3_25-xmlstarlet-1.x
 
 ⬆️ Update alpine_3_25/xmlstarlet to v1.7.0-r0 
